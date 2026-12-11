@@ -47,6 +47,9 @@ Key Insights
 
 Conclusion
 
+## Dashboard Preview
+
+![HR Analytics Dashboard](HR-Analytics-Dashboard.png)
 This HR Analytics Dashboard helps analyze employee data and provides useful insights into workforce distribution and employee attrition using Power BI.
 
 Project File
